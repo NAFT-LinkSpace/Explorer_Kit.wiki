@@ -69,7 +69,7 @@ x<sup>2</sup>+x+1=0
 
 [見出し1に戻る](#見出しh1)
 
-[Home.mdに戻る](Home.md)
+[[Home.mdにもどる|Home]]
 
 - [x] #739
 - [ ] https://github.com/octo-org/octo-repo/issues/740
