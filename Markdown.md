@@ -67,7 +67,7 @@ a<sub>n+1</sub>=3a<sub>n</sub>+4
 
 x<sup>2</sup>+x+1=0
 
-[Home.md](docs/Home.md)
+[Home.md](Home.md)
 
 - [x] #739
 - [ ] https://github.com/octo-org/octo-repo/issues/740
