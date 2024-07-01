@@ -67,7 +67,9 @@ a<sub>n+1</sub>=3a<sub>n</sub>+4
 
 x<sup>2</sup>+x+1=0
 
-[Home.md](#Home)
+[見出し1に戻る](#見出しh1)
+
+[Home.mdに戻る](Home.md)
 
 - [x] #739
 - [ ] https://github.com/octo-org/octo-repo/issues/740
