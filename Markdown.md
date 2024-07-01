@@ -34,7 +34,7 @@ int i = 0; // コード
 
 <img width="200" alt="画像だよ" src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/hoge.png">
 
-| <<1>> | <<2>> | <<3>> |
+| 111 | 222 | 333 |
 |:--|:-:|--:|
 | 1 | 2 | 3 |
 | 1 | 2 | 3 |
@@ -43,7 +43,9 @@ int i = 0; // コード
 
 **ここもすごい！**
 
-*斜め*
+*斜め is not available.*
+
+***多分これもそんな意味ない***
 
 ~~伏せ~~
 
@@ -53,16 +55,11 @@ int i = 0; // コード
 
 [^1]: https://qiita.com/kamorits/items/6f342da395ad57468ae3
 
+ちなみにWikiでは上の注釈はサポートされていないらしい。
+
 \*\*すごくしない\*\*
 
 ここからは[ここ](https://qiita.com/oreo/items/82183bfbaac69971917f)を参考にしました。
-
-<dl>
-  <dt>オレオ</dt>
-  <dd>クッキー&クリーム</dd>
-  <dt>リッツ</dt>
-  <dd>プレーンクラッカー</dd>
-</dl> 
 
 ここからは[Git公式](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
