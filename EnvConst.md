@@ -31,8 +31,52 @@ Raspberry Pi Imagerを次のリンクからパソコンにダウンロードし�
 https://www.raspberrypi.com/software/
 
 ダウンロードが完了したら，起動しインストールを行います．
+次のようにデバイスとOSを設定して「次へ」
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/1.png)
+
+すると，次のようなウィンドウが出るので「設定を編集する」
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/2.png)
+
+上部「一般」のタブで「ユーザー名とパスワードを設定する」にチェックを入れ，ユーザー名とパスワードを入力．
+> [!IMPORTANT]
+> この時に設定したユーザー名とパスワードは必ず控えておいてください！
+
+次に，「Wi-Fiを設定する」にチェックを入れ，SSIDとパスワード及びWifiを使う国を入力．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/3.png)
+
+上部「サービス」のタブで「SSHを有効化する」にチェックを入れ，「パスワード認証を使う」を選択．
+選択したら，「保存」をクリック．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/4.png)
+
+「はい」
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/5.png)
+
+「はい」
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/6.png)
+
+すると，書き込みが開始されます！
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/7.png)
+
+終わったら、次のような画面が表示されます．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/8.png)
+
+そのままmicroSDカードを取り出して、ラズパイにmicroSDを入れます．
+入れたら、ラズパイ給電して起動．
+ラズパイがWi-Fiに接続するまで待ちます．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/9.png)
+
+最初は2分半ほどで接続します．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/10.png)
 
 # 4. リモート接続
 
