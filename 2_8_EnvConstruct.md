@@ -1,4 +1,5 @@
-# 1. 前提
+# 2.8 開発環境構築
+## 2.8.1 前提
 
 |ソフトやOS|バージョン|
 |:-:|:-:|
@@ -6,26 +7,26 @@
 |Raspberry Pi Imager|v1.8.5|
 |Visual Studio Code|1.91.0|
 
-# 2. 準備
+## 2.8.2 準備
 
-## 必要なもの
+### 必要なもの
 - Raspberry Pi 4 (単体)
 - micro SD カード
 - Raspberry Pi 4 への給電器
 - Windows PC (ネット接続済)
 - Wifi (モバイルホットスポットでも可)
 
-## あると役立つもの
+### あると役立つもの
 - micro HDMI - HDMI ケーブル
 - モニター (HDMI接続可)
 - キーボード
 - マウス
 
-## Wifiの確認
+### Wifiの確認
 ネット接続可能なWifiをご準備ください．
 パソコンをモバイルホットスポットとしたWifiでも可能です．
 
-# 3. OSのインストール
+## 2.8.3 OSのインストール
 
 Raspberry Pi Imagerを次のリンクからパソコンにダウンロードします．
 https://www.raspberrypi.com/software/
@@ -78,11 +79,11 @@ https://www.raspberrypi.com/software/
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/10.png)
 
-# 4. リモート接続
+## 2.8.4 リモート接続
 
-# 5. GitHubのコードを複製する
+## 2.8.5 GitHubのコードを複製する
 
-# 6. ライブラリのインストール
+## 2.8.6 ライブラリのインストール
 
-# 7. SkyWayの設定
+## 2.8.7 SkyWayの設定
 
