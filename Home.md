@@ -1,5 +1,7 @@
 # Explorer Kit Wiki
 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/0/1.png" width="">
+
 ここではExplorer kitに関する作り方及び使い方に関する説明を公開しています．
 
 ## 目次
