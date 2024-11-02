@@ -1,1 +1,1 @@
-Custom Footer!!
+<center>NAFT NCS Explorer Kit</center>
