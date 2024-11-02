@@ -12,7 +12,8 @@ JLCPCBで発注する場合，[こちらのページ](https://jlcpcb.com/help/ar
 
 ファイル→製造用出力→ガーバーファイルをクリック
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/KiCad/1.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/KiCad/1.png" width="50%">
+
 
 出力ディレクトリをクリックし，右クリックして新規ファイルを作り，選択する．
 
@@ -22,11 +23,11 @@ JLCPCBで発注する場合，[こちらのページ](https://jlcpcb.com/help/ar
 
 プロットをクリックする．出力メッセージに完了と表示されたらドリルファイルを生成をクリックする．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/KiCad/2.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/KiCad/2.png" width="80%">
 
 ドリルファイルを生成をクリック．出力フォルダーに関してはガーバーファイルと同じ箇所が選択されているかを確認する．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/KiCad/3.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/KiCad/3.png" width="80%">
 
 出来上がったファイルをzipファイルに圧縮することによって発注用のファイルが完成する．
 
@@ -36,19 +37,19 @@ JLCPCBで発注する場合，[こちらのページ](https://jlcpcb.com/help/ar
 
 KiCadのメイン画面（.kicad_pro）を開き，一番下のプラグイン＆コンテンツマネージャーをクリックする．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/1.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/1.png" width="80%">
 
 JLCと入力して検索し，インストールをクリック．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/2.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/2.png" width="80%">
 
 右下の保留中の内容を適用をクリックする．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/3.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/3.png" width="80%">
 
 PCBエディターを開き，右上のFabrication Toolkitをクリックして出てきた画面のGenerateをクリックする．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/4.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/Plugin/4.png" width="80%">
 
 productionというファイルができる．その中のzipファイルが発注用ファイルである．
 
@@ -58,40 +59,41 @@ productionというファイルができる．その中のzipファイルが発�
 
 Add gerber file のボタンをクリックしてガーバーファイルを追加する．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/1.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/1.png" width="80%">
 
 基板のプレビューと値段が表示される．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/2.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/2.png" width="80%">
 
 基本的な設定はデフォルトのままで問題ない．色はお好みのものを選択する．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/3.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/3.png" width="80%">
 
 Mark on PCB の設定を Remove Mark に設定する．（この項目に関してもデフォルトのままでも問題ない．）
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/4.png)
+
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/4.png" width="80%">
 
 SAVE TO CARTをクリックする．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/5.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/5.png" width="50%">
 
 左側のチェックボタンをクリックし，送料の確認をする．（1枚目の基板の割引や送料の関係上，2枚の基板を別々に発注した方が安くなる．）
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/6.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/6.png" width="80%">
 
 2024年10月現在では$0.97での発注が可能．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/7.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/7.png" width="80%">
 
 Secure Checkoutをクリックする．
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/8.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/8.png" width="50%">
 
 住所の入力をし，Continueをクリックする．この時点で送料は元の表示になっているため，お好みの発送方法に変更する．（写真は最も安いパターン）
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/9.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/9.png" width="80%">
 
 最後に支払方法を設定してSubmit Orderをクリックする．（下の方は基板チェックが入ってからの支払いとなるため多少遅くなる可能性がある．）
 
-![画像](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/10.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-1/JLCPCB/10.png" width="80%">
