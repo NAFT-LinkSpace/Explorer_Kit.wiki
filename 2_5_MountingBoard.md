@@ -128,78 +128,36 @@
 
 ### センサーの確認
 
-- アプリでの確認
+#### ● アプリでの確認
+
+次の動画にてアプリでのセンサ確認方法を紹介しております．
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xZFbZnBOYFw?si=PqLA94yetUoULr2A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### ● pythonでの確認
     
-    動画参照
+VSCodeでRemote SSHを用いて確認を行います．
 
-- pythonでの確認
-    
-    VSCodeでRemote SSHを用いて確認を行う
-    
-    基本的な動作としては、確認したいセンサのファイルを開く
-    
-    スクリーンショット手順1 
-    
-    スクリーンショット手順2
-    
-    ヨシ！
+基本的な動作としては、確認したいセンサのファイルを開きます．
 
-- battery (ADC)
-    
-    battery.py
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Sensor_Check/1.png)
 
-    変換された電圧値が表示される
+右上の実行マーク（三角形）をクリックして実行します．
 
-- bme280
+すると，下のログにセンサ値等が表示されます．
 
-    bme280.py
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Sensor_Check/2.png)
 
-    気圧、温度、湿度が表示される
-
-- bno055
-    
-    bno055.py
-
-    9軸センサの値が表示される
-
-- buzzer
-
-    buzzer.py
-
-    メリーさんの羊が流れる
-
-- camera
-
-    なし
-
-- display
-
-    display.py
-    
-    Hello World!がディスプレイに表示される
-- fan
-
-    fan.py
-
-    ファンが回転を停止し、5秒後に回転を再開
-
-- gps
-    
-    gps.py
-
-    GPSからきたメッセージと変換値を表示
-
-- led
-    
-    なし
-
-- motor
-    
-    motor.py
-
-    3秒間前進、1秒間停止、3秒間後進、停止
-- servo
-
-    servo.py
-    
-    絶対角度60度になって1秒停止、絶対角度-60度になって1秒停止を5回繰り返す
+|センサ|pythonファイル|表示|
+|:-:|:-:|:-:|
+|battery (ADC)|battery.py|変換された電圧値が表示される|
+|bme280|bme280.py|気圧、温度、湿度が表示される|
+|bno055|bno055.py|9軸センサの値が表示される|
+|buzzer|buzzer.py|メリーさんの羊が流れる|
+|camera|-|なし|
+|display|display.py|Hello World!がディスプレイに表示される|
+|fan|fan.py|ファンが回転を停止し、5秒後に回転を再開|
+|gps|gps.py|GPSからきたメッセージと変換値を表示|
+|led|-|なし|
+|motor|motor.py|3秒間前進、1秒間停止、3秒間後進、停止|
+|servo|servo.py|絶対角度60度になって1秒停止、絶対角度-60度になって1秒停止を5回繰り返す|

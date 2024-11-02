@@ -200,9 +200,9 @@ Ctrl + S でも可能です．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/8.png)
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/9.png)
-
 次に，Remote SSHの再読み込みを行います．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/9.png)
 
 左のタブにある「リモート（トンネル/SSH）」の右にある再読み込みボタンをクリックします．
 
@@ -402,6 +402,13 @@ Raspberry Piのどのディレクトリにコードを複製するかが聞か�
 ファイルの作成者を信頼します．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/GitHub_Clone/5.png)
+
+複製したコードを一部編集します．
+
+|ファイル名|編集内容|
+|:-:|:-:|
+|code_raspberrypi4/makefile/raspberrypi.service|"naft"を2.8.3で設定したユーザー名に変更|
+|code_raspberrypi4/led.py|"naft"を2.8.3で設定したユーザー名に変更|
 
 ## 2.8.6 ライブラリのインストール
 
