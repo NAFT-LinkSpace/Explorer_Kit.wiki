@@ -22,9 +22,12 @@
 また，FDM方式の3Dプリンターでは印刷のためにフィラメントが必要である．
 以下におすすめのフィラメントを紹介する．
 
+ - [Ender PLAフィラメント](https://x.gd/y7Gyp)
+ - [Creality ABSフィラメント](https://x.gd/QXQPM)
 
 タイヤを印刷する場合，一般的には柔らかい素材としてTPUがよく使用されるため，合わせて購入することを勧める．
 
+ - [eSUN Flexible TPU](https://x.gd/jeBUc)
 
 ### パーツを印刷する
 
