@@ -157,7 +157,7 @@ XHコネクタ
 - スイッチを入れると同時にLEDが点灯し，電圧が12V前後であることを確認する．
 - モーター，サーボへの電源供給には可変三端子レギュレータ―を使用している．初期段階では定格の電圧ではないため，テスターで出力部分の電圧を測りながら半固定ボリュームのつまみを回し，電圧値を調節する必要がある．（モーターの出力は6V，サーボの出力は5V程度に調節）実際の写真は以下のようになっているが，基板やモーターの個体差があるので参考程度にすること．
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/1.jpg" width="60%"> 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/9.jpg" width="40%"> 
 
 
 
