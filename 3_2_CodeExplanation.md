@@ -1,19 +1,6 @@
 # 3.2 コード説明
 
-## 3.2.1 コードの初期設定（SkyWayの設定）
-
-Visual Studio CodeでSSH接続が完了した状態で，次のファイルを開く．
-
-```
-code_raspberrypi4/sub/static/index.js
-```
-
-次の画像の赤い枠で囲まれた場所に2.8でメモしたSkyWayのアプリケーションIDとシークレットキーを書く．
-
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/3-2/Code_Intro/1.png)
-
-
-## 3.2.2 コードのファイル構成
+## 3.2.1 コードのファイル構成
 
 ### ☆code_raspberrypi4
 
@@ -64,7 +51,7 @@ code_raspberrypi4/sub/static/index.js
 |templates/flask.js|ウェブの通信プログラム|
 |templates/index.html|ウェブのレイアウトコード|
 
-## 3.2.3 プログラムの流れ
+## 3.2.2 プログラムの流れ
 
 ### Raspberry Pi 起動
 main.pyを自動的に開始
@@ -97,7 +84,7 @@ main.pyを自動的に開始
 <br>・受信したデータの判別
 <br>・受信したデータを登録されているコマンドと照らし合わせて、コマンドの処理を実行
 
-## 3.2.4 登録されているコマンド
+## 3.2.3 登録されているコマンド
 
 アプリで実行することができるコマンドについて紹介する．
 
@@ -134,7 +121,7 @@ bothMotor 0.3,0.4
 |offFan|-|ファンをOFFにする|
 |autoFan|-|ファンを自動制御モードにする(デフォルト)|
 
-## 3.2.5 新しいコマンドの作成方法
+## 3.2.4 新しいコマンドの作成方法
 
 受信したコマンドの判別処理はmain.pyの下部で行われている．
 
