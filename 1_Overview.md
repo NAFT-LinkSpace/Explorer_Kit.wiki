@@ -42,7 +42,7 @@ Schrittの特徴は大きく分けて，以下の3つである．
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/6.png" width="60%"> 
 
-## 1.5 利用にあたって
+## 1.4 利用にあたって
 
 プログラムを実行、アプリを実行した際に発生した問題や損害については一切責任を負わない.
 
