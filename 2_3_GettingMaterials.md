@@ -83,6 +83,7 @@
 |コンデンサー (1 uF)|[GRM188C81E105KA12](https://akizukidenshi.com/catalog/g/g116993/)|1|40個入|
 |コンデンサー (10 uF)|[GRM188R6YA106MA73](https://akizukidenshi.com/catalog/g/g113161/)|1|10個入|
 |コンデンサー (100 uF)|[GRM188R6YA106MA73](https://akizukidenshi.com/catalog/g/g113161/)|1|40個入|
+|抵抗 (100 Ω)|[RC0603J100R](https://akizukidenshi.com/catalog/g/g114660/)|1|5000個入|
 |抵抗 (10 kΩ)|[RC0603J10K](https://akizukidenshi.com/catalog/g/g115029/)|1|5000個入|
 |抵抗 (1 kΩ)|[RC0603J1K](https://akizukidenshi.com/catalog/g/g114122/)|1|5000個入|
 ### コネクター
