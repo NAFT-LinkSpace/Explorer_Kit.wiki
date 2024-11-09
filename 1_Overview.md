@@ -1,6 +1,6 @@
 # 1. 概要
 
-## 1.1 CanSatとは
+## 1.1 CanSatとは  
 CanSatとは惑星探査を目的とした模擬的なローバーである．CanSatを製作する過程は実際の人工衛星を製作する過程と似ており，
 日本やアメリカを中心として宇宙教育の一環として製作されている．
 
@@ -14,7 +14,7 @@ Schrittは前者のため，ランバック方式について説明する．
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/2.jpg" width="60%"> 
 
 
-## 1.2 Schrittの特徴
+## 1.2 Schrittの特徴  
 Schrittとは私たちがこのキットで製作されるCanSatの名称で，ドイツ語で「段階，ステップ」という意味がある．
 これはSchrittを製作する人たちが自分の状況に合わせて，オプションを段階的に選択しCanSatを製作してほしいという思いから名づけられている．
 Schrittの特徴は大きく分けて，以下の3つである．
@@ -35,14 +35,14 @@ Schrittの特徴は大きく分けて，以下の3つである．
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/5.png" width="25%"> 
 
-## 1.3 大会実績
+## 1.3 大会実績  
 私たちのチームはSchrittを第20回種子島ロケットコンテストCanSat部門遠隔制御カムバックに出場した．種子島ロケットコンテストは日本最大級のCanSatの大会である．毎年全国から約50チームがCanSat部門に参加しており，優勝を目指して競い合っている．
 
 そこで私たちは見事ゴールにタッチし，優勝することができた．
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/6.png" width="60%"> 
 
-## 1.4 利用にあたって
+## 1.4 利用にあたって  
 
 プログラムを実行、アプリを実行した際に発生した問題や損害については一切責任を負わない.
 
