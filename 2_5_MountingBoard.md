@@ -165,21 +165,21 @@ XHコネクタ
 
 #### ● アプリでの確認
 
-次の動画にてアプリでのセンサ確認方法を紹介しております．
+次の動画にてアプリでのセンサ確認方法を紹介している．
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/xZFbZnBOYFw?si=PqLA94yetUoULr2A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### ● pythonでの確認
     
-VSCodeでRemote SSHを用いて確認を行います．
+VSCodeでRemote SSHを用いて確認を行う．
 
-基本的な動作としては、確認したいセンサのファイルを開きます．
+基本的な動作としては、確認したいセンサのファイルを開く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Sensor_Check/1.png)
 
-右上の実行マーク（三角形）をクリックして実行します．
+右上の実行マーク（三角形）をクリックして実行する．
 
-すると，下のログにセンサ値等が表示されます．
+すると，下のログにセンサ値等が表示される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Sensor_Check/2.png)
 

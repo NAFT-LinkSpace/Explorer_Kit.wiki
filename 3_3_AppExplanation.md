@@ -1,9 +1,9 @@
 # 3.3 アプリ説明
 
-アプリは次のリンクからダウンロードすることができます．
+アプリは次のリンクからダウンロードすることができる．
 
 https://play.google.com/store/apps/details?id=com.knorthy.explorerkitapp
 
-また，次の動画にてアプリの説明をしております．
+また，次の動画にてアプリの説明をしている．
 
 [![Explorer Kit App Intro](http://img.youtube.com/vi/xZFbZnBOYFw/0.jpg)](https://www.youtube.com/watch?v=xZFbZnBOYFw)
