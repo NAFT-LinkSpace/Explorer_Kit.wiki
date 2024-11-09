@@ -4,14 +4,14 @@
 CanSatとは惑星探査を目的とした模擬的なローバーである．CanSatを製作する過程は実際の人工衛星を製作する過程と似ており，
 日本やアメリカを中心として宇宙教育の一環として製作されている．
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/1.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/1.png" width="60%"> 
 
 CanSatは大まかに「ランバック方式」と「フライバック方式」に分けられる．
 Schrittは前者のため，ランバック方式について説明する．
 まず小型ロケットやクレーンによって上空から投下される．その後，パラシュートなどの減速機構を用いて軟着陸し，
 ゴールまでのセンサーなどを駆使して到達することを目指す競技である．ゴールに用達する方法は自律制御と遠隔制御があり，
 競技によって異なる．Schrittでは遠隔制御を採用したが，自律制御もできるようなセンサーを搭載している．
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/2.jpg)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/2.png" width="60%"> 
 
 
 ## 1.2 Schrittの特徴
@@ -25,21 +25,21 @@ Schrittの特徴は大きく分けて，以下の3つである．
 4G通信を行ったCanSatは非常に珍しく，私たちは今までに聞いたことがない．4G通信を採用することで，
 スマホが通信可能な場所であればどこからでも操作することが可能になっている．また，アプリについても自分たちで開発しており，Google playにて公開している．
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/3.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/3.png" width="60%"> 
 
 次に製作方法の公開についてである．私たちは今までCanSatの製作方法を公開してこなかった．しかし，初めてCanSatを作る人たちにとって，製作方法の例が少ないのはCanSatを作るにあたりハードルが高い．そこで，私たちは自律制御から遠隔制御まで幅広く対応できるようなCanSatを製作し，製作方法を公開することにした．また，このCanSatの大きな特徴として，自分たちの目的に合わせて，センサーなどを取捨選択することができるということが挙げられる．
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/4.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/4.png" width="50%"> 
 
 最後に画像認識によるゴール推定である．私たちはOpenCVを用いて画像認識を行った．GPSのみでゴールに到達することは，GPSの誤差に左右されるため難しい．そこで最近のCanSatでは，カメラを搭載し，画像認識を行っているものが増えている．Schrittも画像認識ができるようにカメラを搭載しており，ゴールすることを目指せる機体となっている．
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/5.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/5.png" width="50%"> 
 
 ## 1.3 大会実績
 私たちのチームはSchrittを第20回種子島ロケットコンテストCanSat部門遠隔制御カムバックに出場した．種子島ロケットコンテストは日本最大級のCanSatの大会である．毎年全国から約50チームがCanSat部門に参加しており，優勝を目指して競い合っている．
 
 そこで私たちは見事ゴールにタッチし，優勝することができました．
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/6.png)
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/6.png" width="60%"> 
 
 ## 1.4 オプション
 大会参加機体には搭載していないが，拡張できる機能に関して紹介する．
