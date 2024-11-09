@@ -2,13 +2,13 @@
 
 ## 3.2.1 コードの初期設定（SkyWayの設定）
 
-Visual Studio CodeでSSH接続が完了した状態で，次のファイルを開きます．
+Visual Studio CodeでSSH接続が完了した状態で，次のファイルを開く．
 
 ```
 code_raspberrypi4/sub/static/index.js
 ```
 
-次の画像の赤い枠で囲まれた場所に2.8でメモしたSkyWayのアプリケーションIDとシークレットキーを書きます．
+次の画像の赤い枠で囲まれた場所に2.8でメモしたSkyWayのアプリケーションIDとシークレットキーを書く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/3-2/Code_Intro/1.png)
 
@@ -37,7 +37,7 @@ code_raspberrypi4/sub/static/index.js
 
 メインプログラムファイル
 
-このプログラムがアプリ起動時に自動的に実行される
+このプログラムがアプリ起動時に自動的に実行される．
 
 #### ● subフォルダ
 
@@ -99,7 +99,7 @@ main.pyを自動的に開始
 
 ## 3.2.4 登録されているコマンド
 
-アプリで実行することができるコマンドについて紹介します．
+アプリで実行することができるコマンドについて紹介する．
 
 ※引数が複数の時はカンマで区切る
 ```
@@ -136,13 +136,13 @@ bothMotor 0.3,0.4
 
 ## 3.2.5 新しいコマンドの作成方法
 
-受信したコマンドの判別処理はmain.pyの下部で行われています．
+受信したコマンドの判別処理はmain.pyの下部で行われている．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/3-2/Command_Register/1.png)
 
-onFan，offFan，autoFanと同じようにelif文で判別処理を続けて書けばオリジナルのコマンドを作成することができます．
+onFan，offFan，autoFanと同じようにelif文で判別処理を続けて書けばオリジナルのコマンドを作成することができる．
 
-なお，上書き保存後にRaspberry Piかプログラムの再起動が必要です．
+なお，上書き保存後にRaspberry Piかプログラムの再起動が必要である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/3-2/Command_Register/2.png)
 

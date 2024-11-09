@@ -23,15 +23,15 @@
 - マウス
 
 ### Wifiの確認
-ネット接続可能なWifiをご準備ください．
-パソコンをモバイルホットスポットとしたWifiでも可能です．
+ネット接続可能なWifiを準備すること．
+パソコンをモバイルホットスポットとしたWifiでも可能である．
 
 ## 2.8.3 OSのインストール
 
-Raspberry Pi Imagerを次のリンクからパソコンにダウンロードします．
+Raspberry Pi Imagerを次のリンクからパソコンにダウンロードする．
 https://www.raspberrypi.com/software/
 
-ダウンロードが完了したら，起動しインストールを行います．
+ダウンロードが完了したら，起動しインストールを行う．
 次のようにデバイスとOSを設定して「次へ」
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/1.png)
@@ -42,7 +42,7 @@ https://www.raspberrypi.com/software/
 
 上部「一般」のタブで「ユーザー名とパスワードを設定する」にチェックを入れ，ユーザー名とパスワードを入力．
 > [!IMPORTANT]
-> この時に設定したユーザー名とパスワードは必ず控えておいてください！
+> この時に設定したユーザー名とパスワードは必ず控えておくこと！
 
 次に，「Wi-Fiを設定する」にチェックを入れ，SSIDとパスワード及びWifiを使う国を入力．
 
@@ -61,21 +61,21 @@ https://www.raspberrypi.com/software/
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/6.png)
 
-すると，書き込みが開始されます！
+すると，書き込みが開始される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/7.png)
 
-終わったら、次のような画面が表示されます．
+終わったら、次のような画面が表示される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/8.png)
 
-そのままmicroSDカードを取り出して、ラズパイにmicroSDを入れます．
+そのままmicroSDカードを取り出して、ラズパイにmicroSDを入れる．
 入れたら、ラズパイ給電して起動．
-ラズパイがWi-Fiに接続するまで待ちます．
+ラズパイがWi-Fiに接続するまで待つ．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/9.png)
 
-最初は2分半ほどで接続します．
+最初は2分半ほどで接続される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/10.png)
 
@@ -83,38 +83,38 @@ https://www.raspberrypi.com/software/
 
 ### (1) Visual Studio Codeのインストール
 
-Visual Studio Codeのインストーラを次のリンクからダウンロードします．
+Visual Studio Codeのインストーラを次のリンクからダウンロードする．
 https://code.visualstudio.com/Download
 
-次の画像のようにダウンロードが完了したらインストーラを開きます．
+次の画像のようにダウンロードが完了したらインストーラを開く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/1.png)
 
-インストーラを起動したらVisual Studio Codeのインストールの準備を行います．
-使用許諾契約書をお読みいただき，同意します．
+インストーラを起動したらVisual Studio Codeのインストールの準備を行う．
+使用許諾契約書を読み，問題が無ければ同意する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/2.png)
 
-次に，インストール先の指定を行います．
+次に，インストール先の指定を行う．
 
 特に希望が無ければそのまま「次へ」
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/3.png)
 
-スタートメニューフォルダーの指定を行います．
+スタートメニューフォルダーの指定を行う．
 
 特に希望が無ければそのまま「次へ」
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/4.png)
 
-追加タスクの選択を行います．
+追加タスクの選択を行う．
 
 特に希望が無ければ画像のように設定して「次へ」
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/5.png)
 
-インストールの準備が終わると、確認画面に移ります．
-問題がなければインストールを開始してください．
+インストールの準備が終わると、確認画面に移る．
+問題がなければインストールを開始する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/6.png)
 
@@ -122,62 +122,62 @@ https://code.visualstudio.com/Download
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/7.png)
 
-インストールが終わったら，「Visual Studio Codeを実行する」にチェックを入れ，インストールを完了します．
+インストールが終わったら，「Visual Studio Codeを実行する」にチェックを入れ，インストールを完了する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/8.png)
 
-次のような画面が開いたらインストール成功です．
+次のような画面が開いたらインストール成功である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/9.png)
 
 ### (2) Visual Studio Codeの日本語化
 
-次に，Visual Studio Codeの日本語化を行います．
+次に，Visual Studio Codeの日本語化を行う．
 
 > [!NOTE]
-> Visual Studio Codeの日本語化はしなくても問題ありません．
+> Visual Studio Codeの日本語化はしなくても問題はない．
 
-左にあるExtensionsのアイコンをクリックし，検索欄に「Japanese Language Pack」を入力します．
+左にあるExtensionsのアイコンをクリックし，検索欄に「Japanese Language Pack」を入力する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_JP/1.png)
 
-検索結果に表示された「Japanese Language Pack for Visual Studio Code」の「Install」をクリックします．
+検索結果に表示された「Japanese Language Pack for Visual Studio Code」の「Install」をクリックする．
 
-次の画像のように「Uninstall」のボタンが表示されたらインストールが完了した合図です．
+次の画像のように「Uninstall」のボタンが表示されたらインストールが完了した合図である．
 
-右下に「Change Language and Restart」のボタンが表示されるので，これをクリックします．
+右下に「Change Language and Restart」のボタンが表示されるので，これをクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_JP/2.png)
 
-すると，Visual Studio Codeが自動的に再起動され，Visual Studio Codeが日本語化されて表示されます．
+すると，Visual Studio Codeが自動的に再起動され，Visual Studio Codeが日本語化されて表示される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_JP/3.png)
 
 ### (3) Visual Studio CodeのRemoteSSH設定
 
-次に，(2)と同様の手順で「拡張機能(Extension)」のアイコンをクリックして，検索欄に「Remote SSH」と入力します．
+次に，(2)と同様の手順で「拡張機能(Extension)」のアイコンをクリックして，検索欄に「Remote SSH」と入力する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/1.png)
 
-検索結果に表示された「Remote - SSH」の「インストール」をクリックします．
+検索結果に表示された「Remote - SSH」の「インストール」をクリックする．
 
-次の画像のように「アンインストール」のボタンが表示されたらインストールが完了した合図です．
+次の画像のように「アンインストール」のボタンが表示されたらインストールが完了した合図である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/2.png)
 
-一番左の「リモートエクスプローラー」のアイコンをクリックし，左のタブにある「SSH」の歯車アイコン「SSH 構成ファイルを開く」をクリックします．
+一番左の「リモートエクスプローラー」のアイコンをクリックし，左のタブにある「SSH」の歯車アイコン「SSH 構成ファイルを開く」をクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/3.png)
 
-すると，画面上部に次の画像のような表示があるので，そのまま一番上を選択します．（ENTERキーでも可）
+すると，画面上部に次の画像のような表示があるので，そのまま一番上を選択する．（ENTERキーでも可）
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/4.png)
 
-すると，次のようにRemote SSHのconfigを設定できるファイルの編集画面に飛びます．
+すると，次のようにRemote SSHのconfigを設定できるファイルの編集画面に飛ぶ．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/5.png)
 
-次のように書き換えます．
+次のように書き換える．
 
 ```
 Host RaspberryPi4
@@ -186,72 +186,72 @@ Host RaspberryPi4
 ```
 
 > [!IMPORTANT]
-> HostNameはRaspberry PiのIPアドレスです．基本的には「raspberrypi.local」で接続できますが，うまく行かないときはここをRaspberry Piの実際のIPアドレスに変えてみてください．
+> HostNameはRaspberry PiのIPアドレスである．基本的には「raspberrypi.local」で接続できるが，うまく行かないときはここをRaspberry Piの実際のIPアドレスに変えてみること．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/6.png)
 
-書き換えたら，上のバーの「ファイル」から「保存」を選択し，configの保存を行います．
+書き換えたら，上のバーの「ファイル」から「保存」を選択し，configの保存を行う．
 
 Ctrl + S でも可能です．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/7.png)
 
-次の画像のように，configの右にあった「●」が消えていれば保存ができている証です．
+次の画像のように，configの右にあった「●」が消えていれば保存ができている証である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/8.png)
 
-次に，Remote SSHの再読み込みを行います．
+次に，Remote SSHの再読み込みを行う．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/9.png)
 
-左のタブにある「リモート（トンネル/SSH）」の右にある再読み込みボタンをクリックします．
+左のタブにある「リモート（トンネル/SSH）」の右にある再読み込みボタンをクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/10.png)
 
-すると，左のタブに「RaspberryPi4」が表示されます．
+すると，左のタブに「RaspberryPi4」が表示される．
 
-右矢印のアイコン「現在のウィンドウで接続...」をクリックして，Raspberry Piに接続できます．
+右矢印のアイコン「現在のウィンドウで接続...」をクリックして，Raspberry Piに接続する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/11.png)
 
 > [!WARNING]
-> 過去に接続できたが，再度設定したら接続できなくなったときは，次の手順で再度接続してみてください．
+> 過去に接続できたが，再度設定したら接続できなくなったときは，次の手順で再度接続してみること．
 
-まず，次の画像のようにconfig上で右クリックし，「エクスプローラーで表示する」を選択します．
+まず，次の画像のようにconfig上で右クリックし，「エクスプローラーで表示する」を選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/12.png)
 
-すると，次の画像のようにエクスプローラーが表示されます．
+すると，次の画像のようにエクスプローラーが表示される．
 
-「known_hosts」と「known_hosts.old」を削除して，再度接続しなおすと接続できることがあります．
+「known_hosts」と「known_hosts.old」を削除して，再度接続しなおすと接続できることがある．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/13.png)
 
 ### (4) Visual Studio CodeのSSH接続
 
-Raspberry PiにSSH接続しようとすると，次のような表示があります．
+Raspberry PiにSSH接続しようとすると，次のような表示がある．
 
 そのまま続行します．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SSH_Connect/1.png)
 
-次に，2.8.3で設定したパスワードを入力して「ENTER」キーを押します．
+次に，2.8.3で設定したパスワードを入力して「ENTER」キーを押す．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SSH_Connect/2.png)
 
-左下の表示が「SSH: RaspberryPi4」になれば成功です．
+左下の表示が「SSH: RaspberryPi4」になれば成功である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SSH_Connect/3.png)
 
 ### (5) Visual Studio CodeでVNC準備
 
-Visual Studio Codeでターミナルを表示します．
+Visual Studio Codeでターミナルを表示する．
 
-次の画像のように上の「表示」＞「ターミナル」から起動します．
+次の画像のように上の「表示」＞「ターミナル」から起動できる．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/1.png)
 
-下部に表示されたターミナルに次のコマンドを打ちます．
+下部に表示されたターミナルに次のコマンドを打つ．
 
 ```
 sudo raspi-config
@@ -259,151 +259,151 @@ sudo raspi-config
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/2.png)
 
-すると，Raspberry Pi Software Configuration Toolが表示されます．
+すると，Raspberry Pi Software Configuration Toolが表示される．
 
-この画面では上下キーで選択している項目を変更することができ，ENTERキーで決定できます．
+この画面では上下キーで選択している項目を変更することができ，ENTERキーで決定できる．
 
-まず，3番のInterface Optionsを選択します．
+まず，3番のInterface Optionsを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/3.png)
 
-2番目のVNCを選択します．
+2番目のVNCを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/4.png)
 
-Would you like the VNC Server to be enabled? と表示されたら「Yes」を選択します．
+Would you like the VNC Server to be enabled? と表示されたら「Yes」を選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/5.png)
 
-次のような表示がされたら，Raspberry Pi側でのVNCの有効化は成功です！
+次のような表示がされたら，Raspberry Pi側でのVNCの有効化は成功である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/6.png)
 
-Finishを選択して終了します．
+Finishを選択して終了する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Setting/7.png)
 
 ### (6) Real VNCのインストール
 
-次に，VNCソフトウェアのインストールを行います．
+次に，VNCソフトウェアのインストールを行う．
 
-次のリンクからReal VNCのインストーラをダウンロードします．
+次のリンクからReal VNCのインストーラをダウンロードする．
 
 https://www.realvnc.com/en/connect/download/viewer/windows/
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/1.png)
 
-ダウンロードできたら起動します．
+ダウンロードできたら起動する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/2.png)
 
-言語はご自由に設定してください．
+言語はご自由に設定をしていただいて構わない．
 
-今回は英語で設定します．
+今回は英語で設定する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/3.png)
 
-インストールの準備が始まります．
+インストールの準備が始まる．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/4.png)
 
-利用規約を読んで，「I accept the terms in t he License Agreement」にチェックを入れて，次に行きます．
+利用規約を読んで，「I accept the terms in t he License Agreement」にチェックを入れて，次に行く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/5.png)
 
-デスクトップのアイコンを作るかを設定します．
+デスクトップのアイコンを作るかを設定する．
 
-特に希望がなければこのまま次へ行きます．
+特に希望がなければこのまま次へ行く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/6.png)
 
-インストールを開始します．
+インストールを開始する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/7.png)
 
-インストールが終わったら，そのままインストーラを終了します．
+インストールが終わったら，そのままインストーラを終了する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/8.png)
 
-次に，先ほどインストールしたRealVNC Viewerを起動します．
+次に，先ほどインストールしたRealVNC Viewerを起動する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/9.png)
 
-起動したら，サインインを要求されますが，「Sign in to get started」をクリックします．
+起動したら，サインインを要求されますが，「Sign in to get started」をクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/10.png)
 
-サインイン画面が表示されたらCancelを押して，サインインしません．
+サインイン画面が表示されたらCancelを押して，サインインしない．
 
-今回は基本的にサインインはしなくても問題なく動作します．
+今回は基本的にサインインはしなくても問題なく動作する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/11.png)
 
-新しい接続を作成します．
+新しい接続を作成する．
 
-左上の「File」＞「New connection...」をクリックします．
+左上の「File」＞「New connection...」をクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/21.png)
 
-次の画面のように設定します．設定ができたら「OK」を押します．
+次の画面のように設定します．設定ができたら「OK」を押す．
 
 > [!IMPORTANT]
-> VNC ServerはRaspberry PiのIPアドレスです．基本的には「raspberrypi.local」で接続できますが，うまく行かないときはここをRaspberry Piの実際のIPアドレスに変えてみてください．
+> VNC ServerはRaspberry PiのIPアドレスである．基本的には「raspberrypi.local」で接続できるが，うまく行かないときはここをRaspberry Piの実際のIPアドレスに変えてみること．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/22.png)
 
-正しく設定できると，次のようなディスプレイのアイコンが表示されるので，ダブルクリックして接続を開始します．
+正しく設定できると，次のようなディスプレイのアイコンが表示されるので，ダブルクリックして接続を開始する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/23.png)
 
-初めて接続すると，次の表示が出ますが，「Continue」を選択します．
+初めて接続すると，次の表示が出るが，「Continue」を選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/24.png)
 
-2.8.3で設定したユーザー名とパスワードを入力します．
+2.8.3で設定したユーザー名とパスワードを入力する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/25.png)
 
-これからも同じパソコンでログインし続ける場合は，「Remember password」にチェックを入れると今度入れる必要がなくなります．
+これからも同じパソコンでログインし続ける場合は，「Remember password」にチェックを入れると今度入れる必要がなくなる．
 
-入力が終わったら，「OK」をクリックして進みます．
-すると，Raspberry Piの画面が表示されます．
+入力が終わったら，「OK」をクリックして進む．
+すると，Raspberry Piの画面が表示される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/26.png)
 
 ## 2.8.5 GitHubのコードを複製する
 
-次にExplorer KitのGitHubからコードを複製します．
+次にExplorer KitのGitHubからコードを複製する．
 
-必ずSSHの接続が完了した状態で以下の動作は行ってください．
+必ずSSHの接続が完了した状態で以下の動作は行うこと．
 
-Visual Studio Codeの左の「ソース管理」のアイコンから「Clone Repository」を選択し，次のURLを入力し，ENTERを押します．
+Visual Studio Codeの左の「ソース管理」のアイコンから「Clone Repository」を選択し，次のURLを入力し，ENTERを押す．
 ```
 https://github.com/NAFT-LinkSpace/Explorer_Kit.git
 ```
 
 > [!WARNING]
-> パソコンにGitがインストールされていない場合は「Clone Repository」が表示されません．インストールすると表示されます．
+> パソコンにGitがインストールされていない場合は「Clone Repository」が表示されない．インストールすると表示される．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/GitHub_Clone/1.png)
 
-Raspberry Piのどのディレクトリにコードを複製するかが聞かれるので，Desktopを選択します．
+Raspberry Piのどのディレクトリにコードを複製するかが聞かれるので，Desktopを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/GitHub_Clone/2.png)
 
-選択出来たらそのまま「OK」をクリックします．
+選択出来たらそのまま「OK」をクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/GitHub_Clone/3.png)
 
-次のような確認画面が表示されるので，「開く」をクリックします．
+次のような確認画面が表示されるので，「開く」をクリックする．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/GitHub_Clone/4.png)
 
-ファイルの作成者を信頼します．
+ファイルの作成者を信頼する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/GitHub_Clone/5.png)
 
-複製したコードを一部編集します．
+複製したコードを一部編集する．
 
 |ファイル名|編集内容|
 |:-:|:-:|
@@ -412,8 +412,8 @@ Raspberry Piのどのディレクトリにコードを複製するかが聞か�
 
 ## 2.8.6 ライブラリのインストール
 
-次に，複製したコードを実行する準備として，ライブラリのインストールを行います．
-ターミナルを起動して，次のコマンドを打ちます．
+次に，複製したコードを実行する準備として，ライブラリのインストールを行う．
+ターミナルを起動して，次のコマンドを打つ．
 
 ### (1) カメラのライブラリインストール
 
@@ -483,63 +483,63 @@ sudo raspi-config
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/1.png)
 
-3番のInterface Optionsを選択します．
+3番のInterface Optionsを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/2.png)
 
-5番目のI2Cを選択します．
+5番目のI2Cを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/3.png)
 
-Yesを選択します．
+Yesを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/4.png)
 
-Okを選択します．
+Okを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/5.png)
 
-3番のInterface Optionsを選択します．
+3番のInterface Optionsを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/6.png)
 
-5番目のSerial Portを選択します．
+5番目のSerial Portを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/7.png)
 
-Would you like a login shell to be accessible over serial? が表示されたら， Noを選択します．
+Would you like a login shell to be accessible over serial? が表示されたら， Noを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/8.png)
 
-Would you like the serial port hardware to be enabled? が表示されたら， Yesを選択します．
+Would you like the serial port hardware to be enabled? が表示されたら， Yesを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/9.png)
 
-Okを選択します．
+Okを選択する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/10.png)
 
-Finishを選択して終了します．
+Finishを選択して終了する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/11.png)
 
-再起動を行い，設定を反映させます．
+再起動を行い，設定を反映させる．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/Library_Install/12.png)
 
-再起動が終わると，プログラムは自動的に実行されます．
+再起動が終わると，プログラムは自動的に実行される．
 
-しかし，まだSkyWayの設定が終わっていないため，正常に動作しません．
+しかし，まだSkyWayの設定が終わっていないため，正常に動作しない．
 
 ### (4) 4GPiの準備
 
-次のリンクの4GPiの構築方法を参照してください．
+次のリンクの4GPiの構築方法を参照すること．
 
 https://kobore.net/4GPi.mm.html
 
 ## 2.8.7 SkyWayの設定
 
-次のリンクからアプリ-Raspberry Pi間通信で使用するSkyWayの初期設定を開始します．
+次のリンクからアプリ-Raspberry Pi間通信で使用するSkyWayの初期設定を開始する．
 
 https://skyway.ntt.com/ja/
 
@@ -551,45 +551,45 @@ https://skyway.ntt.com/ja/
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/2.png)
 
-メールアドレスとパスワードを設定して，利用規約に同意し，登録します．
+メールアドレスとパスワードを設定して，利用規約に同意し，登録する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/3.png)
 
-すると，仮登録が完了し，設定したメールアドレスにメールが届きます．
+すると，仮登録が完了し，設定したメールアドレスにメールが届く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/4.png)
 
-届いたメール内にあるリンクに飛びます．
+届いたメール内にあるリンクに飛ぶ．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/5.png)
 
-アカウントの登録が完了したので，「ログイン画面へ」からログインを行います．
+アカウントの登録が完了したので，「ログイン画面へ」からログインを行う．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/6.png)
 
-先ほど設定したメールアドレスとパスワードを入力し，「ログイン」します．
+先ほど設定したメールアドレスとパスワードを入力し，「ログイン」する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/7.png)
 
-ポップアップに従い，新しいプロジェクトを作成します．
+ポップアップに従い，新しいプロジェクトを作成する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/8.png)
 
-プロジェクト名はご自由に設定してください．
+プロジェクト名はご自由に設定していただいて構わない．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/9.png)
 
-ポップアップに従い，アプリケーションを作成します．
+ポップアップに従い，アプリケーションを作成する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/10.png)
 
-アプリケーション名はご自由に設定してください．
+アプリケーション名はご自由に設定していただいて構わない．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/11.png)
 
-ここで表示されたアプリケーションIDとシークレットキーをメモしておきます．
+ここで表示されたアプリケーションIDとシークレットキーをメモしておく．
 
-3.2で使用します．
+3.2で使用する．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/12.png)
 
