@@ -56,8 +56,8 @@
 - ホットプレート（必要に応じて）
 - ペーストはんだ（必要に応じて）
 
-順序
-- 表面実装のはんだ付け
+### 順序
+### 表面実装のはんだ付け
 - 表面のはんだ付け（リフロー推奨）
 <div style="text-align: center;">
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/1.png" width="80%"> 
@@ -74,11 +74,11 @@ LED（赤がRGB，黄がチップ）
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/4.png" width="80%"> 
 
-抵抗（赤が100kΩ，黄が1kΩ，青が10kΩ）
+抵抗（赤が100Ω，黄が1kΩ，青が10kΩ）
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/5.png" width="80%"> 
 
-その他（BME280，三端子レギュレータ）
+その他（BME280，3端子レギュレータ）
 </div>
 
 - 裏面のはんだ付け
@@ -93,7 +93,7 @@ LED（赤がRGB，黄がチップ）
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/3.png" width="80%"> 
 
-抵抗（赤が100kΩ，黄が1kΩ，青が10kΩ）
+抵抗（赤が100Ω，黄が1kΩ，青が10kΩ）
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/4.png" width="80%"> 
 
@@ -101,23 +101,24 @@ LED（赤がRGB，黄がチップ）
 
 </div>
 
-- 表面実装以外の素子のはんだ付け
+### 表面実装以外の素子のはんだ付け
 
 - 脚を切断するもの（実際に基板に装着した時に5㎜程度飛び出ているのを目安にして切断する．）
-1. 可変三端子レギュレータ（3つ全て）
-2. ポテンショメーター
+1. 可変3端子レギュレータ（3つ全て．さらに脚も事前に曲げておく）
+2. 可変抵抗
 3. XHコネクタ
 4. ピンソケット
 5. スピーカー
 
-- センサーを付ける順序を間違えると付けられない場合があるので注意して取り付けること．
+- センサーを付ける順序を間違えると付けられない場合があるので以下のことに注意して取り付けること．
 - 裏面のコネクタ，ピンヘッダを全て取り付ける（BNO055に関してはセンサーの載っている基板にピンヘッダを取り付ける前に先にメイン基板の方にピンヘッダをはんだ付けすること）．
+- 裏面のBNO055のブレイクアウト基板のはんだ付け以外が終わったら表面のはんだ付けを行う．可変3端子レギュレータに関しては脚を曲げてからはんだ付けすること．
 
 - 表面
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/6.png" width="80%"> 
 
-可変三端子レギュレーター，可変抵抗，スイッチ
+可変3端子レギュレーター，可変抵抗，スイッチ
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/7.png" width="80%"> 
 
