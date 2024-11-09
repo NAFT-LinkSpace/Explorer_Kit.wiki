@@ -5,7 +5,7 @@
 |:-:|:-:|
 |PC|Windows 11|
 |Raspberry Pi Imager|v1.8.5|
-|Visual Studio Code|1.91.0|
+|Visual Studio Code|1.90.2|
 
 ## 2.8.2 準備
 
@@ -70,7 +70,7 @@ https://www.raspberrypi.com/software/
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/8.png)
 
 そのままmicroSDカードを取り出して、ラズパイにmicroSDを入れる．
-入れたら、ラズパイ給電して起動．
+入れたら、ラズパイに給電して起動．
 ラズパイがWi-Fiに接続するまで待つ．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/OS_Install/9.png)
@@ -110,6 +110,8 @@ https://code.visualstudio.com/Download
 追加タスクの選択を行う．
 
 特に希望が無ければ画像のように設定して「次へ」
+
+※「Codeで開く」もチェックを入れておくと便利である
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VSCode_Install/5.png)
 
@@ -192,7 +194,7 @@ Host RaspberryPi4
 
 書き換えたら，上のバーの「ファイル」から「保存」を選択し，configの保存を行う．
 
-Ctrl + S でも可能です．
+Ctrl + S でも可能である．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/7.png)
 
@@ -202,11 +204,9 @@ Ctrl + S でも可能です．
 
 次に，Remote SSHの再読み込みを行う．
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/9.png)
-
 左のタブにある「リモート（トンネル/SSH）」の右にある再読み込みボタンをクリックする．
 
-![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/10.png)
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/RemoteSSH_Setting/9.png)
 
 すると，左のタブに「RaspberryPi4」が表示される．
 
@@ -307,7 +307,7 @@ https://www.realvnc.com/en/connect/download/viewer/windows/
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/4.png)
 
-利用規約を読んで，「I accept the terms in t he License Agreement」にチェックを入れて，次に行く．
+利用規約を読んで，「I accept the terms in the License Agreement」にチェックを入れて，次に行く．
 
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/VNC_Install/5.png)
 
@@ -413,9 +413,12 @@ Raspberry Piのどのディレクトリにコードを複製するかが聞か�
 ## 2.8.6 ライブラリのインストール
 
 次に，複製したコードを実行する準備として，ライブラリのインストールを行う．
-ターミナルを起動して，次のコマンドを打つ．
+ターミナルを起動して，次のコマンドを順番に打つ．
 
 ### (1) カメラのライブラリインストール
+
+> [!CAUTION]
+> カメラのライブラリインストールがうまく行かなかった場合は飛ばしても良い．ただし，その場合は画像認識ができない．
 
 ```
 sudo apt install cmake libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-tools libgtk2.0-dev  gstreamer1.0-plugins-bad gstreamer1.0-plugins-good
@@ -589,9 +592,16 @@ https://skyway.ntt.com/ja/
 
 ここで表示されたアプリケーションIDとシークレットキーをメモしておく．
 
-3.2で使用する．
-
 ![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-8/SkyWay/12.png)
 
+## 2.8.8 Raspberry Pi側でのSkyWayの設定
 
+Visual Studio CodeでSSH接続が完了した状態で，次のファイルを開く．
 
+```
+code_raspberrypi4/sub/static/index.js
+```
+
+次の画像の赤い枠で囲まれた場所に先ほどメモしたSkyWayのアプリケーションIDとシークレットキーを書く．
+
+![画像だよ](https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/3-2/Code_Intro/1.png)
