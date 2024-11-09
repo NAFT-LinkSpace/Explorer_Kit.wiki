@@ -168,9 +168,12 @@ XHコネクタ
 
 次の動画にてアプリでのセンサ確認方法を紹介している．
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xZFbZnBOYFw?si=PqLA94yetUoULr2A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![Explorer Kit App Intro](http://img.youtube.com/vi/xZFbZnBOYFw/0.jpg)](https://www.youtube.com/watch?v=xZFbZnBOYFw)
 
 #### ● pythonでの確認
+
+> [!WARNING]
+> pythonでの確認は2.8の環境構築が終わってから行うこと．
     
 VSCodeでRemote SSHを用いて確認を行う．
 
@@ -194,6 +197,6 @@ VSCodeでRemote SSHを用いて確認を行う．
 |display|display.py|Hello World!がディスプレイに表示される|
 |fan|fan.py|ファンが回転を停止し、5秒後に回転を再開|
 |gps|gps.py|GPSからきたメッセージと変換値を表示|
-|led|-|なし|
+|LED|-|なし|
 |motor|motor.py|3秒間前進、1秒間停止、3秒間後進、停止|
 |servo|servo.py|絶対角度60度になって1秒停止、絶対角度-60度になって1秒停止を5回繰り返す|
