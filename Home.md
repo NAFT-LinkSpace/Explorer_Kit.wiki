@@ -3,6 +3,7 @@
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/0/1.png" width="60%">
 
 ここではExplorer kitに関する作り方及び使い方に関する説明を公開しています．
+
 ※Explorer Kitとは，「第20回種子島ロケットコンテスト」CanSat部門遠隔制御カムバックに出場し優勝を果たした機体のキットである．
 
 ## 目次
