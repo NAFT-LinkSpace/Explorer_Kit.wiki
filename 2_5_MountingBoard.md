@@ -4,20 +4,20 @@
 
 <div style="text-align: center;">
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/1.jpg" width="80%"> 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/1.jpg" width="60%"> 
 
 メイン基板表面
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/2.jpg" width="80%" > 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/2.jpg" width="60%" > 
 
 メイン基板裏面
 
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/3.jpg" width="80%"> 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/3.jpg" width="60%"> 
 
 ハブ基板表面
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/4.jpg" width="80%" > 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/4.jpg" width="60%" > 
 
 ハブ基板裏面
 </div>
@@ -26,20 +26,20 @@
 
 <div style="text-align: center;">
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/5.jpg" width="80%"> 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/5.jpg" width="40%"> 
 
 メイン基板表面
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/6.jpg" width="80%" > 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/6.jpg" width="40%" > 
 
 メイン基板裏面
 
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/7.jpg" width="80%"> 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/7.jpg" width="40%"> 
 
 ハブ基板表面
 
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/8.jpg" width="80%" > 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/8.jpg" width="40%" > 
 
 ハブ基板裏面
 </div>
@@ -61,18 +61,43 @@
 - 表面のはんだ付け（リフロー推奨）
 <div style="text-align: center;">
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/1.png" width="80%"> 
+
+LED（赤がRGB，黄がチップ）
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/2.png" width="80%"> 
+
+ダイオード
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/3.png" width="80%"> 
+
+コンデンサ（赤が0.1µF，黄が1µF，青が10µF）
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/4.png" width="80%"> 
+
+抵抗（赤が100kΩ，黄が1kΩ，青が10kΩ）
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/5.png" width="80%"> 
+
+その他（BME280，三端子レギュレータ）
 </div>
 
 - 裏面のはんだ付け
 <div style="text-align: center;">
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/1.png" width="80%"> 
+
+モータードライバ，MOSFET，ADコンバーター，ブザー
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/2.png" width="80%"> 
+
+ダイオード，ヒューズ
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/3.png" width="80%"> 
+
+抵抗（赤が100kΩ，黄が1kΩ，青が10kΩ）
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/4.png" width="80%"> 
+
+コンデンサ（赤が0.1µF，黄が1µF，青が10µF，緑が100µF）
 
 </div>
 
@@ -92,14 +117,21 @@
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/6.png" width="80%"> 
 
+可変三端子レギュレーター，可変抵抗，スイッチ
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_front/7.png" width="80%"> 
+
+ピンヘッダー
 
 - 裏面
 
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/5.png" width="80%"> 
 
+XHコネクタ
+
 <img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/Circuit_back/6.png" width="80%"> 
 
+ピンヘッダー
 
 ## 圧着
 - 銅線の被膜を取る（だいたい2~3 mm程度，5 mm程度取って半分に折り曲げて圧着するのもあり．）
@@ -123,7 +155,10 @@
 - リポバッテリーと製作した基板のみを接続する．
 - スイッチを切った状態で4GPiに接続するXHコネクタの電圧を測定し，0Vであることを確認する．
 - スイッチを入れると同時にLEDが点灯し，電圧が12V前後であることを確認する．
-- モーター，サーボへの電源供給には可変三端子レギュレータ―を使用している．初期段階では定格の電圧ではないため，テスターで出力部分の電圧を測りながら半固定ボリュームのつまみを回し，電圧値を調節する必要がある．
+- モーター，サーボへの電源供給には可変三端子レギュレータ―を使用している．初期段階では定格の電圧ではないため，テスターで出力部分の電圧を測りながら半固定ボリュームのつまみを回し，電圧値を調節する必要がある．（モーターの出力は6V，サーボの出力は5V程度に調節）実際の写真は以下のようになっているが，基板やモーターの個体差があるので参考程度にすること．
+
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/2-5/PCB/1.jpg" width="60%"> 
+
 
 
 ### センサーの確認
