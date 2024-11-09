@@ -11,7 +11,7 @@ Schrittは前者のため，ランバック方式について説明する．
 まず小型ロケットやクレーンによって上空から投下される．その後，パラシュートなどの減速機構を用いて軟着陸し，
 ゴールまでのセンサーなどを駆使して到達することを目指す競技である．ゴールに用達する方法は自律制御と遠隔制御があり，
 競技によって異なる．Schrittでは遠隔制御を採用したが，自律制御もできるようなセンサーを搭載している．
-<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/2.png" width="60%"> 
+<img src="https://github.com/NAFT-LinkSpace/Explorer_Kit/wiki/images/1/2.jpg" width="60%"> 
 
 
 ## 1.2 Schrittの特徴
